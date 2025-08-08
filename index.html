@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raqmit - Your All-in-One Digital Solution</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            techblue: '#2563eb',
+            coral: '#fb7185'
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' }
+            }
+          },
+          animation: {
+            fadeIn: 'fadeIn 1s ease-in forwards'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="antialiased text-gray-800">
+  <!-- Navigation -->
+  <header class="fixed w-full bg-white/80 backdrop-blur z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="text-xl font-bold text-techblue">Raqmit</div>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#features" class="hover:text-techblue transition">Features</a>
+        <a href="#pricing" class="hover:text-techblue transition">Pricing</a>
+        <a href="#contact" class="hover:text-techblue transition">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 space-y-2">
+      <a href="#features" class="block">Features</a>
+      <a href="#pricing" class="block">Pricing</a>
+      <a href="#contact" class="block">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-32 pb-20 bg-gradient-to-br from-techblue to-coral text-white" id="hero">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-6">
+        <h1 class="text-4xl md:text-6xl font-extrabold">Your All-in-One Digital Solution</h1>
+        <p class="text-lg md:text-xl">Run your business smarter – from invoicing to POS.</p>
+        <div class="flex space-x-4">
+          <a href="#pricing" class="bg-white text-techblue px-6 py-3 rounded shadow hover:bg-gray-100 transition">Start Free Trial</a>
+          <a href="#demo" class="border border-white px-6 py-3 rounded hover:bg-white hover:text-techblue transition">Watch Demo</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="w-full h-64 bg-white/20 rounded-lg animate-pulse flex items-center justify-center">Dashboard Mockup</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Highlights -->
+  <section class="py-20" id="features">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Core Highlights</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">POS</h3>
+          <p>Simple point of sale system for quick transactions.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Online Ordering</h3>
+          <p>Accept orders from your website and mobile devices.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Inventory</h3>
+          <p>Track stock levels across multiple locations.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Invoicing</h3>
+          <p>Create and send invoices in seconds.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Project & Task Manager</h3>
+          <p>Organize projects and collaborate with your team.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Reports</h3>
+          <p>Insightful analytics to drive better decisions.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Affiliate Program</h3>
+          <p>Grow your business with affiliate partnerships.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Multi-currency</h3>
+          <p>Sell in multiple currencies effortlessly.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition transform">
+          <h3 class="font-semibold mb-2">Multi-user</h3>
+          <p>Control access with user roles and permissions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-20 bg-gray-50" id="how">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">How It Works</h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-techblue text-white flex items-center justify-center">1</div>
+          <p>Sign Up & Customize</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-techblue text-white flex items-center justify-center">2</div>
+          <p>Add Products/Services</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-techblue text-white flex items-center justify-center">3</div>
+          <p>Start Selling</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-techblue text-white flex items-center justify-center">4</div>
+          <p>Track Everything</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries Supported -->
+  <section class="py-20" id="industries">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Industries Supported</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center">
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Restaurants</div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Retail Shops</div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Clinics</div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Freelancers</div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Salons</div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Electronics</div>
+        <div class="p-6 bg-white rounded shadow hover:-translate-y-1 transition">Cafés</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Demo -->
+  <section class="py-20 bg-gray-50" id="demo">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Live Demo</h2>
+      <div class="aspect-w-16 aspect-h-9">
+        <iframe class="w-full h-full rounded" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Demo" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Plans -->
+  <section class="py-20" id="pricing">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-6">Simple, Transparent Pricing</h2>
+      <p class="text-center mb-8">No Setup Fee • Free Updates • Cancel Anytime</p>
+      <div class="flex justify-center mb-12">
+        <label class="inline-flex items-center cursor-pointer">
+          <input type="checkbox" class="sr-only peer">
+          <div class="w-11 h-6 bg-gray-200 rounded-full peer peer-checked:bg-techblue transition"></div>
+          <span class="ml-3 text-sm">Monthly / Yearly</span>
+        </label>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="p-8 border rounded-lg text-center hover:border-techblue transition">
+          <h3 class="text-2xl font-semibold mb-4">1 KD/Day</h3>
+          <p class="mb-6">Perfect for getting started.</p>
+          <a href="#" class="bg-techblue text-white px-6 py-3 rounded">Choose Plan</a>
+        </div>
+        <div class="p-8 border rounded-lg text-center hover:border-techblue transition">
+          <h3 class="text-2xl font-semibold mb-4">25 KD/Month</h3>
+          <p class="mb-6">Ideal for growing businesses.</p>
+          <a href="#" class="bg-techblue text-white px-6 py-3 rounded">Choose Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Raqmit -->
+  <section class="py-20 bg-gray-50" id="why">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Why Raqmit?</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded shadow">Built for Kuwait 🇰🇼</div>
+        <div class="p-6 bg-white rounded shadow">Arabic + English support (RTL ready)</div>
+        <div class="p-6 bg-white rounded shadow">Offline functionality</div>
+        <div class="p-6 bg-white rounded shadow">WhatsApp/SMS Integration</div>
+        <div class="p-6 bg-white rounded shadow">Fast hosting, secure APIs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20" id="testimonials">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Testimonials</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded shadow opacity-0 animate-fadeIn" style="animation-delay:0.1s">
+          <div class="w-16 h-16 bg-gray-300 rounded-full mx-auto mb-4"></div>
+          <h3 class="font-semibold text-center">Sara A.</h3>
+          <p class="text-center mt-2">Raqmit transformed how we manage our store.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow opacity-0 animate-fadeIn" style="animation-delay:0.2s">
+          <div class="w-16 h-16 bg-gray-300 rounded-full mx-auto mb-4"></div>
+          <h3 class="font-semibold text-center">Hamad K.</h3>
+          <p class="text-center mt-2">The reporting features are game-changing.</p>
+        </div>
+        <div class="p-6 bg-white rounded shadow opacity-0 animate-fadeIn" style="animation-delay:0.3s">
+          <div class="w-16 h-16 bg-gray-300 rounded-full mx-auto mb-4"></div>
+          <h3 class="font-semibold text-center">Mona L.</h3>
+          <p class="text-center mt-2">Easy to use and support is fantastic!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 bg-gray-50" id="faq">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">FAQ</h2>
+      <div class="space-y-4">
+        <div class="border rounded">
+          <button class="w-full text-left px-4 py-3 font-medium flex justify-between items-center faq-btn">Is there a setup fee?<span>+</span></button>
+          <div class="px-4 pb-4 hidden">No, Raqmit has no setup fees.</div>
+        </div>
+        <div class="border rounded">
+          <button class="w-full text-left px-4 py-3 font-medium flex justify-between items-center faq-btn">Can I cancel anytime?<span>+</span></button>
+          <div class="px-4 pb-4 hidden">Yes, cancel whenever you like.</div>
+        </div>
+        <div class="border rounded">
+          <button class="w-full text-left px-4 py-3 font-medium flex justify-between items-center faq-btn">Do I need technical knowledge?<span>+</span></button>
+          <div class="px-4 pb-4 hidden">No, Raqmit is built for everyone.</div>
+        </div>
+        <div class="border rounded">
+          <button class="w-full text-left px-4 py-3 font-medium flex justify-between items-center faq-btn">Can I use it in Arabic?<span>+</span></button>
+          <div class="px-4 pb-4 hidden">Yes, it's fully Arabic supported.</div>
+        </div>
+        <div class="border rounded">
+          <button class="w-full text-left px-4 py-3 font-medium flex justify-between items-center faq-btn">Does it support mobile and desktop?<span>+</span></button>
+          <div class="px-4 pb-4 hidden">Yes, works on all devices.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final Call to Action -->
+  <section class="py-20" id="contact">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Your All-in-One Digital Solution</h2>
+      <p class="mb-6">No setup required. Cancel anytime.</p>
+      <a href="#pricing" class="bg-techblue text-white px-8 py-4 rounded">Start Free Trial Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div>
+        <div class="text-2xl font-bold text-white mb-4">Raqmit</div>
+        <div class="flex space-x-4">
+          <a href="#" class="hover:text-white">Instagram</a>
+          <a href="#" class="hover:text-white">Facebook</a>
+          <a href="#" class="hover:text-white">WhatsApp</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">About</a></li>
+          <li><a href="#features" class="hover:text-white">Features</a></li>
+          <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div class="md:text-right">
+        <p>&copy; <span id="year"></span> Raqmit</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click', function() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const answer = btn.nextElementSibling;
+        answer.classList.toggle('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
